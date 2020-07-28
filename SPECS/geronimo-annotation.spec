@@ -1,6 +1,6 @@
 Name:           geronimo-annotation
 Version:        1.0
-Release:        25%{?dist}
+Release:        26%{?dist}
 Summary:        Java EE: Annotation API v1.3
 License:        ASL 2.0
 URL:            http://geronimo.apache.org/
@@ -8,7 +8,7 @@ BuildArch:      noarch
 
 Source0:        http://repo2.maven.org/maven2/org/apache/geronimo/specs/%{name}_1.3_spec/%{version}/%{name}_1.3_spec-%{version}-source-release.zip
 
-BuildRequires:  maven-local
+BuildRequires:  maven-local-openjdk8
 BuildRequires:  mvn(org.apache.felix:maven-bundle-plugin)
 BuildRequires:  mvn(org.apache.geronimo.specs:specs:pom:)
 
@@ -41,6 +41,9 @@ This package defines the common annotations.
 %license LICENSE NOTICE
 
 %changelog
+* Sat Jan 25 2020 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.0-26
+- Build with OpenJDK 8
+
 * Tue Nov 05 2019 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.0-25
 - Mass rebuild for javapackages-tools 201902
 
